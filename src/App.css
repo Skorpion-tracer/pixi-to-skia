@@ -15,8 +15,8 @@
 
     > button {
         width: 100%;
-        border: none;
         background-color: #c4ffc4;
+        border: 2px solid black;
         padding: 10px;
     }
 }
